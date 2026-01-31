@@ -13,7 +13,7 @@ os.makedirs(MODELS_DIR, exist_ok=True)
 
 # --- Configuración de Google Gemini ---
 # IMPORTANTE: Reemplazar con la API Key real para que funcione la traducción
-GEMINI_API_KEY = "AIzaSyDKqpmmSFiu92d5so-lr3kz_2EI54uc9Kc" 
+GEMINI_API_KEY = "tu api key" 
 GEMINI_MODEL_NAME = "models/gemini-2.5-flash" 
 
 # --- Hiperparámetros de Machine Learning (Deep Learning) ---
